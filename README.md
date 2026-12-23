@@ -41,7 +41,7 @@ You need Windows and Cosmoteer 0.30.4c. The mod is started through CosmoteerLoad
 1. Download `CosmoteerOptimisations.zip` from the [latest release](../../releases/latest).
 2. Make sure Steam is running, then open `CosmoteerLoader.exe`. If Windows shows a blue "Windows protected your PC" window, click **More info → Run anyway**.
 3. If it says "Game installation not found", click **Browse…** and pick your Cosmoteer folder, the one with `Data` and `Standard Mods` in it.
-4. Click **Launch**.
+4. Click **Launch**. The first time, the loader's window may open again instead of the game. Click **Launch** again there.
 5. On the title screen, click **MODS**, open the menu next to the red X and choose **Install Mod…**.
 6. Pick `CosmoteerOptimisations.zip`. Don't extract it first.
 
