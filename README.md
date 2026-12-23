@@ -42,21 +42,14 @@ You need Windows and Cosmoteer 0.30.4c. The mod is started through CosmoteerLoad
 2. Make sure Steam is running, then open `CosmoteerLoader.exe`. If Windows shows a blue "Windows protected your PC" window, click **More info → Run anyway**.
 3. If it says "Game installation not found", click **Browse…** and pick your Cosmoteer folder, the one with `Data` and `Standard Mods` in it.
 4. Click **Launch**.
-5. On the title screen, click **MODS**, open the menu in the top corner of the window and choose **Show Folder → User Mods**. A folder opens.
-6. Extract `CosmoteerOptimisations.zip` into that folder. It should end up like this:
+5. On the title screen, click **MODS**, open the menu next to the red X and choose **Install Mod…**.
+6. Pick `CosmoteerOptimisations.zip`. Don't extract it first.
 
-   ```text
-   Mods
-   └── CosmoteerOptimisations
-       ├── CosmoteerOptimisations.dll
-       └── mod.rules
-   ```
-
-7. Back in the game, close the **MODS** window. The mod shows up the next time you open it.
+If a second CosmoteerLoader window opens while you're picking the file, just close it. The loader does that when the game stands still for 10 seconds.
 
 ### 3. Turn it on
 
-1. Click **MODS** and select **Cosmoteer Optimisations**.
+1. In the same **MODS** window, select **Cosmoteer Optimisations**.
 2. Click **Approve mod code… → Approve code**, then **Restart Later**.
 3. Click **Activate**, so the mod says **(ON)** in the list. Then click **Okay** and **Restart Now**.
 
@@ -72,8 +65,8 @@ Always start the game with `CosmoteerLoader.exe`. If you start it from Steam, th
 
 ### Update or remove
 
-- **Update:** close the game, delete the `CosmoteerOptimisations` folder from your mods folder and extract the new zip there. Then approve the code again, because the loader asks after every change.
-- **Remove:** deactivate the mod in **MODS**, or delete its folder. Your saves work without it.
+- **Update:** choose **Install Mod…** again with the new zip and confirm that it should overwrite the old one. If the file is called something like `CosmoteerOptimisations (1).zip`, remove the ` (1)` first, or you get the mod twice. Then approve the code again, because the loader asks after every change.
+- **Remove:** select the mod in **MODS** and click **Deactivate**. Your saves work without it.
 
 If [Cosmoteer Server](https://github.com/JasonP01/CosmoteerHeadless) is loaded in the same game, this mod switches itself off, because the server has all of this built in.
 
