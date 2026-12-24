@@ -2,7 +2,7 @@
 
 An optional mod that makes Cosmoteer smoother without changing the game. It works in single player and in multiplayer, including with players who don't have it.
 
-Built for Cosmoteer **0.30.4c**. It's a C# mod, so it needs [CosmoteerLoader](https://github.com/millfreedom/CosmoteerLoader); the normal game ignores it.
+Works with Cosmoteer **0.30.5a** and **0.30.4c**. It's a C# mod, so it needs [CosmoteerLoader](https://github.com/millfreedom/CosmoteerLoader); the normal game ignores it. The mod itself also runs on 0.30.3d, but CosmoteerLoader 2.4.4 can't start that version. [Cosmoteer Server](https://github.com/JasonP01/CosmoteerHeadless) has all of this built in and does support it.
 
 ## What it does
 
@@ -25,11 +25,11 @@ In multiplayer tests, a player with the mod and one without stayed in sync, incl
 - **When you host, commands can respond slower with distant players:** about half a second during lag spikes, up from a quarter, so that the round doesn't stutter.
 - **It helps most in big campaigns.** In a small round you won't notice much.
 - **Big explosions still slow the game down.**
-- **It's built for one version of the game.** After a Cosmoteer update it may not work until there's a new release.
+- **It only supports the game versions above.** After a Cosmoteer update it may not work until there's a new release.
 
 ## Install
 
-You need Windows and Cosmoteer 0.30.4c. The mod is started through CosmoteerLoader, a separate program that lets Cosmoteer load C# mods. You don't need to install .NET.
+You need Windows and one of the Cosmoteer versions above. The mod is started through CosmoteerLoader, a separate program that lets Cosmoteer load C# mods. You don't need to install .NET.
 
 ### 1. Get CosmoteerLoader
 
@@ -78,6 +78,6 @@ Install the .NET 10 SDK and run this with the path to your own copy of the game:
 dotnet build -c Release -p:GameDir="C:\path\to\Cosmoteer"
 ```
 
-`dist\CosmoteerOptimisations.zip` is the file for a release.
+`dist\CosmoteerOptimisations.zip` is the file for a release. Build releases against 0.30.3d: that gives a .NET 9 DLL, which runs on all supported versions.
 
 This is an unofficial project and isn't affiliated with Walternate Realities.

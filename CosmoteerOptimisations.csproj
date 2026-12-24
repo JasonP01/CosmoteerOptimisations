@@ -1,10 +1,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
     <Nullable>enable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <GameDir Condition="'$(GameDir)' == ''">$(MSBuildProjectDirectory)\..\CosmoteerHeadless\Cosmoteer</GameDir>
+    <!-- 0.30.3 runs on .NET 9 and later versions on .NET 10. Releases are built with 0.30.3's files, because only a .NET 9 DLL runs on both. -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <GameRuntime>$(GameDir)\Bin\Cosmoteer.runtimeconfig.json</GameRuntime>
+    <TargetFramework Condition="Exists('$(GameRuntime)') And $([System.IO.File]::ReadAllText('$(GameRuntime)').Contains('net9.0'))">net9.0-windows</TargetFramework>
     <ReleaseFiles>$(MSBuildProjectDirectory)\obj\package</ReleaseFiles>
   </PropertyGroup>
 

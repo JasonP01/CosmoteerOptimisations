@@ -1,7 +1,7 @@
 ID = pt.cosmoteer_optimisations
 Name = "Cosmoteer Optimisations"
-Version = 0.1
-CompatibleGameVersions = ["0.30.4c"]
+Version = 0.2
+CompatibleGameVersions = ["0.30.3d", "0.30.4c", "0.30.5a"]
 ModifiesGameplay = false
 Author = "JasonP01"
 Description = "Makes large battles, saving and hosting smoother without changing the game. Optional: works with players who don't have it."
