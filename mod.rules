@@ -1,6 +1,6 @@
 ID = pt.cosmoteer_optimisations
 Name = "Cosmoteer Optimisations"
-Version = 0.2
+Version = 1.0
 CompatibleGameVersions = ["0.30.3d", "0.30.4c", "0.30.5a"]
 ModifiesGameplay = false
 Author = "JasonP01"
