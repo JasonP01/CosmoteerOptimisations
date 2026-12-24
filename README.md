@@ -2,7 +2,7 @@
 
 An optional mod that makes Cosmoteer smoother without changing the game. It works in single player and in multiplayer, including with players who don't have it.
 
-Works with Cosmoteer **0.30.5a** and **0.30.4c**. It's a C# mod, so it needs [CosmoteerLoader](https://github.com/millfreedom/CosmoteerLoader); the normal game ignores it. The mod itself also runs on 0.30.3d, but CosmoteerLoader 2.4.4 can't start that version. [Cosmoteer Server](https://github.com/JasonP01/CosmoteerHeadless) has all of this built in and does support it.
+Works with Cosmoteer **0.30.5a**, **0.30.4c** and **0.30.3d**. It's a code mod, so it needs [Cosmoteer Loader](https://github.com/JasonP01/CosmoteerLoader), which already comes with it. [Cosmoteer Server](https://github.com/JasonP01/CosmoteerHeadless) has all of this built in.
 
 ## What it does
 
@@ -20,7 +20,7 @@ In multiplayer tests, a player with the mod and one without stayed in sync, incl
 
 ## Drawbacks
 
-- **It needs CosmoteerLoader** to start the game.
+- **It needs Cosmoteer Loader**, and the game takes longer to start with a code mod on.
 - **A save isn't finished the moment the game continues.** Writing a big one takes a few more seconds in the background, so don't close the game right after saving.
 - **When you host, commands can respond slower with distant players:** about half a second during lag spikes, up from a quarter, so that the round doesn't stutter.
 - **It helps most in big campaigns.** In a small round you won't notice much.
@@ -29,44 +29,16 @@ In multiplayer tests, a player with the mod and one without stayed in sync, incl
 
 ## Install
 
-You need Windows and one of the Cosmoteer versions above. The mod is started through CosmoteerLoader, a separate program that lets Cosmoteer load C# mods. You don't need to install .NET.
+1. Install [Cosmoteer Loader](https://github.com/JasonP01/CosmoteerLoader/releases/latest): download `CosmoteerLoaderSetup.exe` and open it.
+2. Start Cosmoteer the way you always do and click **MODS** on the title screen.
+3. Select **Cosmoteer Optimisations**, click **Activate**, then **Okay** and **Restart Now**.
 
-### 1. Get CosmoteerLoader
-
-1. Download `CosmoteerLoader-win-x64.zip` from [its latest release](https://github.com/millfreedom/CosmoteerLoader/releases/latest).
-2. Right-click the zip, choose **Extract All…** and pick a new folder for it, such as `C:\CosmoteerLoader`. Don't use your Cosmoteer folder.
-
-### 2. Add the mod
-
-1. Download `CosmoteerOptimisations.zip` from the [latest release](../../releases/latest).
-2. Make sure Steam is running, then open `CosmoteerLoader.exe`. If Windows shows a blue "Windows protected your PC" window, click **More info → Run anyway**.
-3. If it says "Game installation not found", click **Browse…** and pick your Cosmoteer folder, the one with `Data` and `Standard Mods` in it.
-4. Click **Launch**. The first time, the loader's window may open again instead of the game. Click **Launch** again there.
-5. On the title screen, click **MODS**, open the menu next to the red X and choose **Install Mod…**.
-6. Pick `CosmoteerOptimisations.zip`. Don't extract it first.
-
-If a second CosmoteerLoader window opens while you're picking the file, just close it. The loader does that when the game stands still for 10 seconds.
-
-### 3. Turn it on
-
-1. In the same **MODS** window, select **Cosmoteer Optimisations**.
-2. Click **Approve mod code… → Approve code**, then **Restart Later**.
-3. Click **Activate**, so the mod says **(ON)** in the list. Then click **Okay** and **Restart Now**.
-
-To check that it works, open **MODS** and select the mod. It should show `CosmoteerOptimisations.dll` under "Loaded code".
-
-### Playing with it
-
-Always start the game with `CosmoteerLoader.exe`. If you start it from Steam, the game still works but the mod does nothing. To start the loader from PowerShell:
-
-```powershell
-& "C:\CosmoteerLoader\CosmoteerLoader.exe"
-```
+To check that it works, select it in **MODS** again. It should say "Contains code: running".
 
 ### Update or remove
 
-- **Update:** choose **Install Mod…** again with the new zip and confirm that it should overwrite the old one. If the file is called something like `CosmoteerOptimisations (1).zip`, remove the ` (1)` first, or you get the mod twice. Then approve the code again, because the loader asks after every change.
-- **Remove:** select the mod in **MODS** and click **Deactivate**. Your saves work without it.
+- **Update:** a newer Cosmoteer Loader brings the newest version with it. You can also download `CosmoteerOptimisations.zip` from the [latest release](../../releases/latest) and choose **Install Mod…** in the menu next to the red X of the **MODS** window. If the file is called something like `CosmoteerOptimisations (1).zip`, remove the ` (1)` first, or you get the mod twice.
+- **Remove:** select it in **MODS** and click **Deactivate**, or uninstall it there. Your saves work without it.
 
 If [Cosmoteer Server](https://github.com/JasonP01/CosmoteerHeadless) is loaded in the same game, this mod switches itself off, because the server has all of this built in.
 
