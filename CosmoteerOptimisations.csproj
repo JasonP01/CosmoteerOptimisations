@@ -2,6 +2,7 @@
   <PropertyGroup>
     <UseWindowsForms>true</UseWindowsForms>
     <Nullable>enable</Nullable>
+    <DebugType>none</DebugType>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <GameDir Condition="'$(GameDir)' == ''">$(MSBuildProjectDirectory)\..\CosmoteerHeadless\Cosmoteer</GameDir>
     <!-- 0.30.3 runs on .NET 9 and later versions on .NET 10. Releases are built with 0.30.3's files, because only a .NET 9 DLL runs on both. -->
