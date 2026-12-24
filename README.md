@@ -1,3 +1,5 @@
+Disclaimer: This project was Assisted by Claude, all outputs were human reviewed
+
 # Cosmoteer Optimisations
 
 An optional mod that makes Cosmoteer smoother without changing the game. It works in single player and in multiplayer, including with players who don't have it.
@@ -29,7 +31,7 @@ In multiplayer tests, a player with the mod and one without stayed in sync, incl
 
 ## Install
 
-1. Install [Cosmoteer Loader](https://github.com/JasonP01/CosmoteerLoader/releases/latest): download `CosmoteerLoaderSetup.exe` and open it. It finds the game by itself. If Windows shows a blue "Windows protected your PC" window, click **More info → Run anyway**.
+1. Install [Cosmoteer Loader](https://github.com/JasonP01/CosmoteerLoader/releases/latest): download `CosmoteerLoaderSetup.exe` and open it. It finds the game by itself. If Windows shows a blue "Windows protected your PC" window, click **More info → Run anyway**. It shows that because the file isn't signed: signing costs money, and this is a free project.
 2. Start Cosmoteer the way you always do, from Steam or a shortcut, and click **MODS** on the title screen.
 3. Select **Cosmoteer Optimisations**, click **Activate**, then **Okay** and **Restart Now**.
 
@@ -50,6 +52,6 @@ Install the .NET 10 SDK and run this with the path to your own copy of the game:
 dotnet build -c Release -p:GameDir="C:\path\to\Cosmoteer"
 ```
 
-`dist\CosmoteerOptimisations.zip` is the file for a release. Build releases against 0.30.3d: that gives a .NET 9 DLL, which runs on all supported versions.
+`dist\CosmoteerOptimisations.zip` is the file for a release. GitHub builds and publishes the releases by itself when a version tag is pushed. Releases are built against 0.30.3d: that gives a .NET 9 DLL, which runs on all supported versions.
 
 This is an unofficial project and isn't affiliated with Walternate Realities.
