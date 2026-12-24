@@ -2,7 +2,7 @@
 
 An optional mod that makes Cosmoteer smoother without changing the game. It works in single player and in multiplayer, including with players who don't have it.
 
-Works with Cosmoteer **0.30.5a**, **0.30.4c** and **0.30.3d**. It's a code mod, so it needs [Cosmoteer Loader](https://github.com/JasonP01/CosmoteerLoader), which already comes with it. [Cosmoteer Server](https://github.com/JasonP01/CosmoteerHeadless) has all of this built in.
+Tested and working with Cosmoteer **0.30.5a**, **0.30.4c** and **0.30.3d**. It's a code mod, so it needs [Cosmoteer Loader](https://github.com/JasonP01/CosmoteerLoader), which already comes with it. [Cosmoteer Server](https://github.com/JasonP01/CosmoteerHeadless) has all of this built in.
 
 ## What it does
 
@@ -29,8 +29,8 @@ In multiplayer tests, a player with the mod and one without stayed in sync, incl
 
 ## Install
 
-1. Install [Cosmoteer Loader](https://github.com/JasonP01/CosmoteerLoader/releases/latest): download `CosmoteerLoaderSetup.exe` and open it.
-2. Start Cosmoteer the way you always do and click **MODS** on the title screen.
+1. Install [Cosmoteer Loader](https://github.com/JasonP01/CosmoteerLoader/releases/latest): download `CosmoteerLoaderSetup.exe` and open it. It finds the game by itself. If Windows shows a blue "Windows protected your PC" window, click **More info → Run anyway**.
+2. Start Cosmoteer the way you always do, from Steam or a shortcut, and click **MODS** on the title screen.
 3. Select **Cosmoteer Optimisations**, click **Activate**, then **Okay** and **Restart Now**.
 
 To check that it works, select it in **MODS** again. It should say "Contains code: running".
